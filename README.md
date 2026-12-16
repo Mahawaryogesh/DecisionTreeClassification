@@ -111,11 +111,11 @@ All 30 test samples were correctly classified in this particular train-test spli
 
 ### 1. Confusion Matrix Heatmap
 
-![Confusion Matrix](confusion_matrix.png)
+[Confusion Matrix](confusion_matrix.png)
 
 ### 2. Decision Tree Visualization
 
-![Decision Tree](decision_tree.png)
+[Decision Tree](decision_tree.png)
 
 ## 🚀 How to Run This Project
 
