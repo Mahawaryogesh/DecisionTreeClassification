@@ -106,16 +106,15 @@ The model achieved the following results on the selected test dataset:
 ```
 
 All 30 test samples were correctly classified in this particular train-test split. This result does not guarantee the same performance on other splits or unseen real-world data.
-
 ## 📷 Project Visualizations
 
 ### 1. Confusion Matrix Heatmap
 
-[Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](Confusion_matrix.png)
 
 ### 2. Decision Tree Visualization
 
-[Decision Tree](decision_tree.png)
+![Decision Tree](DecisionTree.png)
 
 ## 🚀 How to Run This Project
 
