@@ -126,11 +126,8 @@ other splits or unseen real-world data.
 ## 🚀 How to Run This Project
 
 ### Step 1: Clone the Repository
-
-Replace `YOUR-USERNAME` with your GitHub username.
-
 ``` bash
-git clone https://github.com/YOUR-USERNAME/Iris-Flower-Classification.git
+git clone https://github.com/Mahawaryogesh/DecisionTreeClassification.git
 ```
 
 ### Step 2: Navigate to the Project Directory
@@ -154,18 +151,6 @@ python iris_classification.py
 The program displays the model evaluation results and generates the
 visualization images.
 
-## 📁 Project Structure
-
-``` text
-Iris-Flower-Classification/
-│
-├── iris_classification.py
-├── README.md
-├── requirements.txt
-│
-├── confusion_matrix.png
-└── decision_tree.png
-```
 
 ## 📚 Key Learnings
 
@@ -179,14 +164,6 @@ Through this project, I learned:
 -   Confusion matrix interpretation.
 -   Precision, recall, and F1-score.
 -   Machine learning model visualization using Python.
-
-## 🔮 Future Improvements
-
--   Implement Random Forest Classification.
--   Perform K-Fold Cross-Validation.
--   Apply hyperparameter tuning.
--   Compare Decision Tree with other classification algorithms.
--   Evaluate performance on different train-test splits.
 
 ## 👨‍💻 Author
 
